@@ -36,14 +36,34 @@ A Z80 assembler is required; ZASM was used during development. ORG values are ta
 
 Copyright (c) 2026 Jun Watanabe
 
-本リポジトリの著者オリジナルのソースコードは、MITライセンスのもとで公開する予定です。
+著者オリジナルのソースコードはMITライセンスで公開します。
+詳細は [LICENSE](LICENSE) を参照してください。
 
-第三者由来のコードはMITライセンスの適用対象外とし、原著作者のライセンス条件に従います。
+第三者由来のコードについては、原著作者の著作権および
+ライセンス条件に従います。
+詳細は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+を参照してください。
 
 CP/M本体は本リポジトリに含まれていません。
 
-The original source code developed by the author is intended to be released under the MIT License.
+The author's original source code is released under
+the MIT License. See [LICENSE](LICENSE) for details.
 
-Third-party code is excluded from the MIT License and remains subject to its original licensing terms.
+Third-party code remains subject to its original
+copyright and licensing terms.
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+for details.
 
-The CP/M operating system itself is not included in this repository.
+The CP/M operating system itself is not included
+in this repository.
+
+## AIの活用 / AI Assistance
+
+本プロジェクトでは、ソフトウェア開発、コードの検討、
+技術資料の作成および整理に生成AI（ChatGPT）を
+補助ツールとして活用しています。
+
+Generative AI (ChatGPT) has been used as an
+assistance tool for software development, code
+review, and technical documentation.
+
