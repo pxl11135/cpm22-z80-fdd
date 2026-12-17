@@ -1,3 +1,13 @@
+; Original project: xmodem80 (XR.Z80)
+; Original author: Mats Engstrom (SmallRoomLabs)
+; Copyright (c) 2017 Mats Engstrom
+; Modified by Jun Watanabe, 2026
+;
+; SPDX-License-Identifier: MIT
+; https://github.com/mengstr/xmodem80
+; See THIRD_PARTY_NOTICES.md for full license terms.
+;
+
 ;*****************************************************************************
 ; XR - Xmodem Receive for Z80 CP/M 2.2
 ; Modified for:
